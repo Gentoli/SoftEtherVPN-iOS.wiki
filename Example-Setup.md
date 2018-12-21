@@ -1,5 +1,5 @@
 1. setup support files  
-cd to <SoftEtherVPN-iOS>/src/iOS  
+cd to `<SoftEtherVPN-iOS>/src/iOS`  
 run  
 ~~~~ bash
 $pod install
